@@ -36,6 +36,7 @@ return {
 				html = ts_adjacent,
 				openscad = { "topiary" },
 				go = { "goimports", "gofmt" },
+				rust = { "rustfmt" },
 			},
 		})
 	end,
